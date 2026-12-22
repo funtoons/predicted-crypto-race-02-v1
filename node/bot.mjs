@@ -146,6 +146,7 @@ async function placeMarketOrder(symbol, side, qty) {
     asset_class: "crypto",
     side,
     type: "market",
+    time_in_force: "gtc",
     qty: qty.toFixed(8),
     client_order_id: clientOrderId,
   };
